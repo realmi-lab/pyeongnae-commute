@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">평내 출퇴근시간</string>
+    <string name="widget_card_name">출근 · 카드 (4×2)</string>
+    <string name="widget_bar_name">출근 · 한줄 (4×1)</string>
+    <string name="widget_square_name">출근 · 빅넘버 (2×2)</string>
+    <string name="widget_mini_name">출근 · 미니 (2×1)</string>
+    <string name="widget_evening_card_name">퇴근 · 카드 (4×2)</string>
+    <string name="widget_evening_bar_name">퇴근 · 한줄 (4×1)</string>
+    <string name="widget_evening_square_name">퇴근 · 빅넘버 (2×2)</string>
+    <string name="widget_evening_mini_name">퇴근 · 미니 (2×1)</string>
+    <string name="widget_description">보라색 심플 위젯 · 터치 시 즉시 새로고침</string>
+    <string name="widget_evening_description">퇴근(강변 → 평내) 보라색 위젯 · 터치 시 즉시 새로고침</string>
+</resources>
